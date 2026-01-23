@@ -1,5 +1,6 @@
 
-#  Task 1: Web scraping
+#  Task 1: Web scraping Book Data
+# Project: Book Reviews Analysis
 
 # ----------------------------------------
 # Import required libraries
@@ -51,9 +52,8 @@ for page in range(1, 6):
         # ----------------------------------------
         response = requests.get(url, headers=HEADERS, timeout=10)
 
-        # ----------------------------------------
         # Check HTTP status
-        # ----------------------------------------
+        
         if response.status_code != 200:
             print(f"⚠️ Failed page {page} (Status {response.status_code})")
             continue

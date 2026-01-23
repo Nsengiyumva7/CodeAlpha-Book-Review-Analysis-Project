@@ -1,6 +1,8 @@
 # ----------------------------------------
-#  Task 1 Final Mini-project: Web scraping analysis Visualization & Sentiment Analysis
+#  Task 1 Final Mini-project: 
 # ----------------------------------------
+
+# Web scraping analysis Visualization & Sentiment Analysis
 
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -15,6 +17,7 @@ os.makedirs("charts", exist_ok=True)
 # ----------------------------------------
 # 1️⃣ Load Raw Data
 # ----------------------------------------
+
 df = pd.read_csv("data/raw_books.csv")
 
 print("\nFirst 5 rows:")
@@ -29,6 +32,7 @@ print(df.info())
 
 # ---- Clean 'price' column
 # Remove all non-digit/non-dot characters (removes £, Â, etc.)
+
 df["price"] = df["price"].str.replace(r"[^\d.]", "", regex=True).astype(float)
 
 # ---- Convert rating text → numeric
