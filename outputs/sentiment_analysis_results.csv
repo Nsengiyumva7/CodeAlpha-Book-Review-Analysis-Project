@@ -1,0 +1,6 @@
+review_id,rating,sentiment,emotions
+1,5,Positive,joy
+2,2,Negative,"anger, anger"
+3,3,Positive,sadness
+4,1,Negative,anger
+5,3,Negative,neutral
