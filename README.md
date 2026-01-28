@@ -118,11 +118,10 @@ This project was built as part of a **Data Analysis Internship – Task 4: Senti
 ## 🗂️ Project Structure
 
 Book Review Project/
-├── analysis/
+├── analysisTask2/
 │ ├── analysis-eda.py
 │ ├── analysis-edadataclean.py
 │ └── analysis-edastatistical.py
-│ ├── analysis.py
 │ ├── edadatastructure.py
 │ └── edatrendpattern.py
 ├── charts/
@@ -133,15 +132,16 @@ Book Review Project/
 ├── data/
 │ └── amazon_reviews.py
 │
-├── scraper/
+├── scraperTask1/
 │ ├── books_scraper.py
+  ├── analysis.py
 │ 
 │ 
-├── sentiment/
+├── sentimentTask4/
 │ ├── sentiment_analysis.py
 │ ├── sentiment_visualization.py
 │ └── sentiment_dashboard.py
-├── visualization/
+├── visualizationTask3/
 │ 
 │ ├── matpriceratingplot.py
 │ └── seavis.py
