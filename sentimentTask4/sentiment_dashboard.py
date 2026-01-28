@@ -7,7 +7,7 @@
 from collections import Counter
 import matplotlib.pyplot as plt
 import seaborn as sns
-from sentiment.sentiment_analysis import analysis_results
+from sentimentTask4.sentiment_analysis import analysis_results
 import os
 
 # -------------------------

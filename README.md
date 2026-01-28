@@ -1,9 +1,14 @@
+👤 Author
+
+Nsengiyumva Eugene
+Data Analysis Intern
+
 # Book Review Data Analysis Project
 
 This project analyzes book data scraped from an online bookstore to uncover insights about pricing, ratings, and patterns in reader satisfaction. The project follows a structured data analysis workflow from web scraping to exploratory data analysis and visualization.
 
 
-## Project Tasks
+## Project Tasks:
 
 ### Task 1: Web Scraping
 - Scraped book data including title, price, rating, and availability
@@ -34,11 +39,6 @@ This project analyzes book data scraped from an online bookstore to uncover insi
 - Matplotlib / Seaborn (Task 3)
 - Git & GitHub
 
-### Task 3: Data Visualization 
-- Visualize price and rating distributions
-- Explore relationships between variables
-- Highlight anomalies using charts
-
 # Book Reviews Dashboard Summary
 
 ## Objective
@@ -62,22 +62,6 @@ The scatter plot reveals no strong linear relationship between price and rating,
 Book quality, rather than price alone, appears to be the primary driver of customer satisfaction.
 
 
-### Task 4: Sentiment Analysis (Planned)
-- Apply sentiment analysis to book reviews
-- Compare sentiment scores with numeric ratings
-
-
-## Data Visualization & Insights
-
-### Rating Distribution
-Most books in the dataset receive ratings between 3 and 5, with a strong concentration around rating 4, indicating generally positive reader sentiment.
-
-### Ratings Across Price Ranges
-Medium-priced books tend to receive higher and more consistent ratings compared to lower- and higher-priced alternatives, suggesting perceived value plays a role in user satisfaction.
-
-### Price vs Rating Relationship
-There is no strong correlation between book price and rating, indicating that higher-priced books do not necessarily deliver better user experiences.
-
 ## 📊 Data Visualization (Task 3)
 
 This project includes a complete visualization pipeline using Matplotlib and Seaborn.
@@ -91,16 +75,26 @@ This project includes a complete visualization pipeline using Matplotlib and Sea
 ### Key Insight
 Medium-priced books consistently receive higher average ratings, suggesting that readers perceive the best value within this range.
 
+### Rating Distribution
+Most books in the dataset receive ratings between 3 and 5, with a strong concentration around rating 4, indicating generally positive reader sentiment.
+
+### Ratings Across Price Ranges
+Medium-priced books tend to receive higher and more consistent ratings compared to lower- and higher-priced alternatives, suggesting perceived value plays a role in user satisfaction.
+
+### Price vs Rating Relationship
+There is no strong correlation between book price and rating, indicating that higher-priced books do not necessarily deliver better user experiences.
+
 All charts are generated programmatically and saved to the `charts/` directory.
 
-Amazon Reviews Sentiment & Emotion Analysis
+
+
+# 📚 Amazon Book Review Sentiment Analysis
+Task 4 Amazon Reviews Sentiment & Emotion Analysis
 
 - Lexicon-based sentiment analysis using VADER
 - Emotion detection using NRC-style lexicon
 - Applied to Amazon product reviews
 - Visualized sentiment trends and emotion patterns
-
-# 📚 Amazon Book Review Sentiment Analysis
 
 ## 📌 Project Overview
 This project analyzes Amazon book reviews using **Natural Language Processing (NLP)** techniques to:

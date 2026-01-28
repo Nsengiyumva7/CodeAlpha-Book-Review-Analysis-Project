@@ -6,6 +6,7 @@
 # Text preprocessing techniques
 # Lexicon-based sentiment analysis (TextBlob, VADER)
 # Emotion detection and classification
+# run"python -m sentimentTask4.sentiment_analysis"
 
 import pandas as pd
 import os
